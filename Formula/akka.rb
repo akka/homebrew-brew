@@ -13,7 +13,7 @@
 # limitations under the License.
 
 class Akka < Formula
-    version "3.0.86"
+    version "3.0.87"
     desc "Akka :: Command Line Interface"
     homepage "https://akka.io"
     license "https://downloads.lightbend.com/website/legal/lightbend-commercial-software-license-agreement.txt"
@@ -21,16 +21,16 @@ class Akka < Formula
     if OS.mac?
         if Hardware::CPU.intel?
             url "https://downloads.akka.io/#{version}/akka_darwin_amd64_#{version}.tar.gz"
-            sha256 "377691254ed9d4b2b529e7605c6a1758caa41d477dad752087613e2061f9176f"
+            sha256 "34947b18db466bed06a3fe222ed17e5c670f5012b32d85721bf16a99231ee136"
         else
             url "https://downloads.akka.io/#{version}/akka_darwin_arm64_#{version}.tar.gz"
-            sha256 "99db37548a58815be8bc3ef710d0c868e3700ec2c1a9d6c5f7bf13518064efa2"
+            sha256 "d2493f8c00d79768d95f5ad369659c03d86d08ceec19e89914262ba0a61cf8b7"
         end
     end
 
     if OS.linux?
         url "https://downloads.akka.io/#{version}/akka_linux_amd64_#{version}.tar.gz"
-        sha256 "d272e3f13ef61feeca7e6145a2e6e031a71fd9859a235c7f4a3dbc86f360f532"
+        sha256 "3c778f869d7ec87e63181f9e1040485fb059eae6cd2ec51f662133db63366059"
     end
 
     def install
